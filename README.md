@@ -33,7 +33,7 @@ Apixion is a self-hosted application, not a hosted service. You run the bot, mod
 1. Clone the repository and enter its directory:
 
    ```bash
-   git clone https://github.com/<YOUR-USERNAME>/Apixion.git
+   git clone https://github.com/lokjef/Apixion.git
    cd Apixion
    ```
 
