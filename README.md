@@ -43,6 +43,8 @@ Apixion is a self-hosted application, not a hosted service. You run the bot, mod
    python -m venv .venv
    # Linux/macOS
    source .venv/bin/activate
+   ```bash
+   python -m venv .venv
    # Windows PowerShell
    .venv\Scripts\Activate.ps1
    ```
@@ -54,6 +56,9 @@ Apixion is a self-hosted application, not a hosted service. You run the bot, mod
    pip install -r requirements.txt
    # Linux/macOS
    cp .env.example .env
+   ```
+   ```bash
+   python -m venv .venv
    # Windows PowerShell
    Copy-Item .env.example .env
    ```
