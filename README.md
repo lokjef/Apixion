@@ -40,27 +40,27 @@ Apixion is a self-hosted application, not a hosted service. You run the bot, mod
 2. Create and activate a virtual environment:
 
    ```bash
-   python -m venv .venv
    # Linux/macOS
+   python -m venv .venv
    source .venv/bin/activate
    ```
    ```bash
-   python -m venv .venv
    # Windows PowerShell
+   python -m venv .venv
    .venv\Scripts\Activate.ps1
    ```
 
 3. Install dependencies and create your local configuration:
 
    ```bash
+   # Linux/macOS
    python -m pip install --upgrade pip
    pip install -r requirements.txt
-   # Linux/macOS
    cp .env.example .env
    ```
    ```bash
-   python -m venv .venv
    # Windows PowerShell
+   python -m venv .venv
    Copy-Item .env.example .env
    ```
 
