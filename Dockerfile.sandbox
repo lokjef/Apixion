@@ -1,0 +1,18 @@
+FROM python:3.12-slim
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    MPLCONFIGDIR=/tmp/matplotlib
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    bash coreutils ca-certificates curl git zip unzip \
+    build-essential poppler-utils nodejs npm \
+    tesseract-ocr tesseract-ocr-eng tesseract-ocr-rus \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN python -m pip install --no-cache-dir numpy pandas matplotlib
+
+WORKDIR /workspace
+# The container is an execution target for `docker exec`; keep it alive without a TTY.
+CMD ["sleep", "infinity"]
